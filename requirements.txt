@@ -1,0 +1,19 @@
+# SoilHealth AI — Python dependencies
+
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# ML & data
+scikit-learn==1.4.2
+xgboost==2.0.3
+pandas==2.2.2
+numpy==1.26.4
+joblib==1.4.2
+
+# Validation
+pydantic==1.10.17
+
+# Dev / testing
+httpx==0.27.0
+pytest==8.2.0
